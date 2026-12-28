@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品集與拍攝方案｜拾光影像工作室 Light &amp; Frame Studio</title>
+  <meta name="description" content="瀏覽拾光影像工作室個人寫真、情侶紀錄、商業空間攝影作品集，查看公開透明的拍攝方案價格與常見問題 FAQ。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="主導覽列">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-logo__zh">拾光影像</span>
+        <span class="brand-logo__en">Light &amp; Frame</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="index.html" class="nav-link">首頁</a></li>
+        <li><a href="about.html" class="nav-link">關於攝影師</a></li>
+        <li><a href="portfolio.html" class="nav-link active" aria-current="page">作品與方案</a></li>
+        <li><a href="contact.html" class="nav-link">聯絡預約</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <span class="section-eyebrow">Portfolio &amp; Packages</span>
+        <h1>作品集與拍攝方案</h1>
+        <p>點擊上方分類按鈕篩選你喜歡的風格，點擊任意照片即可開啟燈箱檢視大圖與拍攝筆記。</p>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="section-eyebrow" style="display: block; text-align: center; margin-bottom: 20px;">作品分類展示</h2>
+
+        <div class="filter-bar" role="group" aria-label="作品分類篩選">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">全部作品</button>
+          <button type="button" class="filter-btn" data-filter="portrait" aria-pressed="false">個人寫真</button>
+          <button type="button" class="filter-btn" data-filter="couple" aria-pressed="false">情侶紀錄</button>
+          <button type="button" class="filter-btn" data-filter="commercial" aria-pressed="false">商業空間</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <article class="portfolio-item" tabindex="0" role="button"
+            data-category="portrait"
+            data-img="img/portfolio-portrait-1.jpg"
+            data-title="窗光裡的午後私語"
+            data-desc="個人寫真｜棚內自然窗光・50mm f/1.2，以暖米色針織搭配白紗漫射光，呈現鬆弛真實的氣質。">
+            <figure>
+              <div class="portfolio-item__thumb">
+                <img src="img/portfolio-portrait-1.jpg" alt="窗光裡的午後私語 — 個人寫真" loading="lazy">
+                <span class="portfolio-item__zoom" aria-hidden="true">點擊放大檢視</span>
+              </div>
+              <figcaption class="portfolio-item__caption">
+                <span class="work-tag">個人寫真</span>
+                <h3>窗光裡的午後私語</h3>
+                <p>棚內自然窗光・底片暖調</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="portfolio-item" tabindex="0" role="button"
+            data-category="portrait"
+            data-img="img/portfolio-portrait-2.jpg"
+            data-title="林蔭微風與金色斜陽"
+            data-desc="個人寫真｜戶外公園日落前 1 小時・85mm f/1.4，利用樹影與柔和逆光勾勒溫暖髮絲與神情。">
+            <figure>
+              <div class="portfolio-item__thumb">
+                <img src="img/portfolio-portrait-2.jpg" alt="林蔭微風與金色斜陽 — 個人寫真" loading="lazy">
+                <span class="portfolio-item__zoom" aria-hidden="true">點擊放大檢視</span>
+              </div>
+              <figcaption class="portfolio-item__caption">
+                <span class="work-tag">個人寫真</span>
+                <h3>林蔭微風與金色斜陽</h3>
+                <p>戶外黃金時段・個人形象</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="portfolio-item" tabindex="0" role="button"
+            data-category="couple"
+            data-img="img/portfolio-couple-1.jpg"
+            data-title="河畔日落的並肩漫步"
+            data-desc="情侶紀錄｜台北河濱黃昏・35mm f/1.4，邊走邊聊捕捉兩人相視大笑的無壓力互動瞬間。">
+            <figure>
+              <div class="portfolio-item__thumb">
+                <img src="img/portfolio-couple-1.jpg" alt="河畔日落的並肩漫步 — 情侶紀錄" loading="lazy">
+                <span class="portfolio-item__zoom" aria-hidden="true">點擊放大檢視</span>
+              </div>
+              <figcaption class="portfolio-item__caption">
+                <span class="work-tag">情侶紀錄</span>
+                <h3>河畔日落的並肩漫步</h3>
+                <p>逆光紀實・雙人情感</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="portfolio-item" tabindex="0" role="button"
+            data-category="couple"
+            data-img="img/portfolio-couple-2.jpg"
+            data-title="咖啡香氣中的日常陪伴"
+            data-desc="情侶紀錄｜木質窗邊咖啡館・50mm f/1.2，重現彼此週末約會的熟悉默契與溫柔眼神。">
+            <figure>
+              <div class="portfolio-item__thumb">
+                <img src="img/portfolio-couple-2.jpg" alt="咖啡香氣中的日常陪伴 — 情侶紀錄" loading="lazy">
+                <span class="portfolio-item__zoom" aria-hidden="true">點擊放大檢視</span>
+              </div>
+              <figcaption class="portfolio-item__caption">
+                <span class="work-tag">情侶紀錄</span>
+                <h3>咖啡香氣中的日常陪伴</h3>
+                <p>生活感約會・暖色紀實</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="portfolio-item" tabindex="0" role="button"
+            data-category="commercial"
+            data-img="img/portfolio-commercial-1.jpg"
+            data-title="木嶼咖啡｜手沖吧台晨光"
+            data-desc="商業空間｜獨立咖啡廳品牌形象・35mm f/1.4，透過斜射日光與熱氣層次詮釋職人空間氛圍。">
+            <figure>
+              <div class="portfolio-item__thumb">
+                <img src="img/portfolio-commercial-1.jpg" alt="木嶼咖啡手沖吧台晨光 — 商業空間" loading="lazy">
+                <span class="portfolio-item__zoom" aria-hidden="true">點擊放大檢視</span>
+              </div>
+              <figcaption class="portfolio-item__caption">
+                <span class="work-tag">商業空間</span>
+                <h3>木嶼咖啡｜手沖吧台晨光</h3>
+                <p>品牌空間形象・編輯風格</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="portfolio-item" tabindex="0" role="button"
+            data-category="commercial"
+            data-img="img/portfolio-commercial-2.jpg"
+            data-title="器物與烘焙｜餐桌靜物誌"
+            data-desc="商業空間｜選物與手工烘焙商品照・50mm f/1.2，以亞麻布與午後窗影突顯手作品的溫潤質地。">
+            <figure>
+              <div class="portfolio-item__thumb">
+                <img src="img/portfolio-commercial-2.jpg" alt="器物與烘焙餐桌靜物誌 — 商業空間" loading="lazy">
+                <span class="portfolio-item__zoom" aria-hidden="true">點擊放大檢視</span>
+              </div>
+              <figcaption class="portfolio-item__caption">
+                <span class="work-tag">商業空間</span>
+                <h3>器物與烘焙｜餐桌靜物誌</h3>
+                <p>品牌商品攝影・自然窗影</p>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Packages -->
+    <section class="section section--alt" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-heading">
+          <span class="section-eyebrow">Pricing Packages</span>
+          <h2 id="pricing-title">拍攝方案與收費標準</h2>
+          <p>所有方案皆為透明一口價，無隱藏加價項目，讓你安心挑選最適合的記錄方式。</p>
+          <div class="divider-line" aria-hidden="true"></div>
+        </header>
+
+        <div class="grid-3">
+          <article class="pricing-card">
+            <h3 class="pricing-card__name">輕量個人寫真</h3>
+            <p class="pricing-card__subtitle">適合個人形象、生活紀實、畢業紀念與職場頭像</p>
+            <p class="pricing-card__price">NT$ 4,800</p>
+            <ul class="pricing-features">
+              <li>1.5 小時棚內或單一戶外景點拍攝</li>
+              <li>手工精修調色 15 張</li>
+              <li>當日調色毛片全數給予</li>
+              <li>含行前線上風格溝通</li>
+              <li>高畫質雲端相簿交件（保留 90 天）</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">預約此方案</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured">
+            <span class="pricing-badge">最受歡迎</span>
+            <h3 class="pricing-card__name">雙人／情侶紀錄</h3>
+            <p class="pricing-card__subtitle">適合情侶週年、閨蜜寫真、便服輕婚紗與登記紀錄</p>
+            <p class="pricing-card__price">NT$ 7,800</p>
+            <ul class="pricing-features">
+              <li>2.5 小時拍攝（可棚內＋鄰近街景／河畔）</li>
+              <li>手工精修調色 30 張</li>
+              <li>當日調色毛片全數給予</li>
+              <li>含行前雙人色系與穿搭建議企劃</li>
+              <li>高畫質雲端相簿交件（保留 90 天）</li>
+            </ul>
+            <a href="contact.html" class="btn btn-accent">預約此方案</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3 class="pricing-card__name">品牌商業空間</h3>
+            <p class="pricing-card__subtitle">適合獨立咖啡廳、選物店、工作室與手工品牌形象</p>
+            <p class="pricing-card__price">NT$ 12,000 <span>起</span></p>
+            <ul class="pricing-features">
+              <li>半日（4 小時）空間與商品實地拍攝</li>
+              <li>手工精修調色 40 張（含橫直構圖）</li>
+              <li>含品牌官網與社群商業授權使用</li>
+              <li>含行前動線規劃與光線時段建議</li>
+              <li>可依品牌需求客製加時或加購精修張數</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">洽詢商業專案</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section-heading">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 id="faq-title">常見問題</h2>
+          <p>整理預約前大家最關心的細節，若有其他想法也歡迎直接聯繫我們。</p>
+          <div class="divider-line" aria-hidden="true"></div>
+        </header>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>交件時間要多久？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>拍攝完成後約 3 個工作天內會先提供全部調色毛片連結供挑選精修；確認挑片清單後，約 14 個工作天內完成手工精修與雲端高畫質交件。若有急件需求（如婚禮展示或新品上市），請於預約時提前告知。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>拍攝當天下雨怎麼辦？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>若原定為戶外拍攝且氣象預報降雨機率偏高，我們會於拍攝前 24 小時主動與您聯繫討論：您可選擇免費改期一次（三個月內皆可重新安排），或直接轉移至拾光自然光攝影棚進行室內拍攝，彈性安心。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>需要自備服裝與妝髮嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>所有方案預設為自備日常服裝與自然妝髮，行前我們會提供專屬的色系與版型穿搭指南（建議大地色、米白、燕麥色或低飽和單品）。若希望加購專業彩妝造型師到棚服務，工作室有長期配合的清新妝髮老師可協助預約。</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>如何支付訂金保留檔期？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>填寫預約表單並確認有空檔後，我們會提供銀行轉帳資訊。請於 3 日內匯款方案總額之 30% 作為訂金即正式保留檔期，尾款 70% 於拍攝當日結束後以現金或轉帳支付即可。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="lightbox__dialog">
+        <button type="button" id="lightbox-close" class="lightbox__close" aria-label="關閉放大預覽">&times;</button>
+        <div class="lightbox__img-wrap">
+          <img id="lightbox-img" src="img/portfolio-portrait-1.jpg" alt="作品放大預覽">
+        </div>
+        <div class="lightbox__info">
+          <h3 id="lightbox-title">作品標題</h3>
+          <p id="lightbox-desc">作品拍攝說明</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-brand__title">拾光影像工作室</p>
+          <p>Light &amp; Frame Studio — 專注於自然光人像、情侶情感與品牌空間紀實，用底片暖調為生活留下溫柔切片。</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">營業與聯絡資訊</h2>
+          <ul class="footer-list">
+            <li>營業時間：週二至週日 10:00–19:00（全預約制）</li>
+            <li>工作室地點：台北市文山區（近捷運萬芳醫院站）</li>
+            <li>Instagram：@lightandframe.studio</li>
+            <li>LINE 官方帳號：@lightframe</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">網站導覽</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="about.html">關於攝影師</a></li>
+            <li><a href="portfolio.html">作品集與拍攝方案</a></li>
+            <li><a href="contact.html">聯絡與檔期預約</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Light &amp; Frame Studio. All Rights Reserved.</p>
+        <a href="https://a114032012-create.github.io/" class="footer-resume-link" target="_blank" rel="noopener noreferrer">回到個人履歷網站 &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
