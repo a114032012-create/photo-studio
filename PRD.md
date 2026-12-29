@@ -59,4 +59,5 @@
   2. `portfolio.html` 作品分類即時篩選、圖片燈箱 (Lightbox) 放大預覽與 FAQ 手風琴摺疊。
   3. `contact.html` 預約表單必填欄位驗證與送出成功提示（攔截預設跳轉）。
   4. **跨頁防呆檢查**：選取特定頁面元素前一律加上 `if (元素存在)` 判斷，避免在其他分頁產生 Console 報錯。
+- **全站原創實拍影像規範**：全站皆採用攝影師王宥心 Yuiko 實拍作品（統一小寫 `.jpg` 檔名存於 `img/`，並針對超過 2MB 之原圖最佳化至長邊 1920px 以內以兼顧畫質與載入速度）。橫幅與卡片縮圖以明確 `aspect-ratio` 搭配 `object-fit: cover` 與人像防裁切 `object-position`（`center top` / `center 20%`）呈現，燈箱預覽則採用 `object-fit: contain`（`max-width: 90vw; max-height: 85vh`）完整展示直式與橫式原圖。
 - **技術紅線 (Negative Constraints)**：嚴格禁止引入 Vue、React、Next.js、Angular、Vite、Tailwind CSS 或任何前端框架，亦禁止產生 `package.json`、`node_modules` 或任何需要 Node.js / `npm` 編譯打包之工具鏈。
